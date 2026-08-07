@@ -1,6 +1,8 @@
 \# Detecting Cybersecurity Threats using Deep Learning
 
 
+![Cybersecurity Threat Detection](cyber_photo.jpg)
+
 
 \## Project Overview
 
